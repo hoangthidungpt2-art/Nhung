@@ -1,0 +1,9 @@
+﻿linh_vuc,N_j,so_nhan_vang,so_dong_chua_nhan,KN3_so_X_nhan_vang,KN3_ty_le_X_nhan_vang,KN3_ty_le_du_doan_X,KN4_so_X_nhan_vang,KN4_ty_le_X_nhan_vang,KN4_ty_le_du_doan_X,s_KN3,s_KN4,CSI,can_duoi,can_tren,KN3_cat_ve_0,KN3_cat_ve_1,KN4_cat_ve_0,KN4_cat_ve_1,ghi_chu
+"Bảo hiểm xã hội, y tế, thất nghiệp",130,29,101,21,0.7241,0.5545,4,0.1379,0.3168,0.7304,0.3238,47.29,36.93,55.49,0,57,0,0,
+"Doanh nghiệp, hộ kinh doanh",41,9,32,5,0.5556,0.2188,2,0.2222,0.2812,0.1713,0.2946,76.7,60.81,87.89,734,0,19,0,"ít nhãn vàng; KN3: p chạm biên, khoảng tin cậy chỉ để tham khảo"
+"Giáo dục, y tế, lao động khác",53,10,43,6,0.6,0.3023,2,0.2,0.3256,0.2996,0.3562,67.21,53.66,79.35,129,0,0,0,
+"Hộ tịch, cư trú, căn cước",232,47,185,17,0.3617,0.3081,12,0.2553,0.3892,0.2657,0.4535,64.04,54.79,73.19,11,0,0,0,
+"Khác, chưa phân loại",192,55,137,22,0.4,0.2701,9,0.1636,0.4599,0.2327,0.4946,63.63,53.6,71.81,122,0,0,2,
+"Kỹ thuật cổng, tài khoản",37,17,20,6,0.3529,0.6,6,0.3529,0.25,0.607,0.3028,54.51,42.75,66.73,0,471,134,1,"KN3: p chạm biên, khoảng tin cậy chỉ để tham khảo"
+"Thuế, phí, lệ phí",77,29,48,13,0.4483,0.1875,12,0.4138,0.5208,0.1695,0.6135,60.85,49.68,68.51,952,0,0,126,"KN3: p chạm biên, khoảng tin cậy chỉ để tham khảo"
+"Đất đai, nhà ở",200,17,183,0,0.0,0.071,8,0.4706,0.6175,0.0,0.8666,56.67,51.25,65.74,1997,0,0,408,"KN3: p chạm biên, khoảng tin cậy chỉ để tham khảo; KN4: p chạm biên, khoảng tin cậy chỉ để tham khảo"
